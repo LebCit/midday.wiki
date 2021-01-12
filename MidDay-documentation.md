@@ -25,7 +25,7 @@ Finally, MidDay's HTML template was ported to WordPress.
 Under each section, controls are explained in details.  
 Note that the first section _Sidebar Image_ is only for the home page, each post and page can have their own sidebar image by assigning a Featured image to the post or the page.
 
-4- MidDay a Responsive, Clear, Clean, Bold and dead Simple WordPress theme. Perfect for personal or company blogs.
+4- MidDay is a Responsive, Clear, Clean, Bold and dead Simple WordPress theme. Perfect for personal or company blogs.
 
 ## Feedback / Issue ?
 Head over the support page to tell me if you’re having some issues or if you wish to see some features added to the theme 😉  
