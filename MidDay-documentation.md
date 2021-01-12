@@ -13,7 +13,7 @@ This WordPress theme wouldn’t have seen the light without :
 After releasing my first WordPress theme, [The Clean Blog](https://wordpress.org/themes/the-clean-blog/), in 2017 and rewriting it from ground up in 2019, I wanted to create a new responsive, clear, clean, bold and dead simple WordPress theme, without any unnecessary functionalities or bells and whistles...  
 My main concern was typography, I wanted a responsive, big and bold typography, so I chose [Mike Riethmuller](https://twitter.com/MikeRiethmuller) approach explained in [Precise control over responsive typography](https://www.madebymike.com.au/writing/precise-control-responsive-typography/).  
 Then, looking here and there for templates with big sidebar, I've been inspired by the templates mentioned above.  
-A little from this, a little from that, and MidDay's HTML template was born.
+A little from this, a little from that, and MidDay's HTML template was born.  
 Finally, MidDay's HTML template was ported to WordPress.
 
 ## Usage
