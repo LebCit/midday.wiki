@@ -27,6 +27,21 @@ Note that the first section _Sidebar Image_ is only for the home page, each post
 
 4- MidDay is a Responsive, Clear, Clean, Bold and dead Simple WordPress theme. Perfect for personal or company blogs.
 
+## Frequently Asked Questions
+
+<details>
+<summary>The Menu is not opening !</summary>
+This is because this menu needs at least 2 items !
+</details>
+<details>
+<summary>The Menu is not showing children items !</summary>
+This is because this menu is a one level menu only !
+</details>
+<details>
+<summary>Does this theme support any plugins?</summary>
+MidDay includes support for Infinite Scroll in Jetpack.
+</details>
+
 ## Feedback / Issue ?
 Head over the support page to tell me if you’re having some issues or if you wish to see some features added to the theme 😉  
 You can also leave a review on the reviews page to give me a push 👍  
