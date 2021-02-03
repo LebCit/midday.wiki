@@ -51,5 +51,7 @@ Thanks in advance for your feedback !
 I really hope that this theme will be useful for a lot of WordPress users and that they'll enjoy using it.  
 I'll be making improvements to MidDay from time to time, and be talking about it here, so stay tuned !
 
+*This documentation is also available on [my site](https://lebcit.github.io/)*
+
 SYA,
 LebCit.
