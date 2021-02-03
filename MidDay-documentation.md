@@ -17,7 +17,7 @@ A little from this, a little from that, and MidDay's HTML template was born.
 Finally, MidDay's HTML template was ported to WordPress.
 
 ## Usage
-1- To use this theme, you have to download it from the WordPress themes repository and add it under _Appearance→Themes→Add New→Upload Theme_, or search for **MidDay** under _Appearance→Themes→Add New_ in the backend.
+1- To use this theme, you have to [download](https://wordpress.org/themes/midday/) it from the WordPress themes repository and add it under _Appearance→Themes→Add New→Upload Theme_, or search for **MidDay** under _Appearance→Themes→Add New_ in the backend.
 
 2- Please note that this theme's menu is a one level depth only, meaning that there is no sub-menu, so even if you add them they will not appear.
 
@@ -43,8 +43,8 @@ MidDay includes support for Infinite Scroll in Jetpack.
 </details>
 
 ## Feedback / Issue ?
-Head over the support page to tell me if you’re having some issues or if you wish to see some features added to the theme 😉  
-You can also leave a review on the reviews page to give me a push 👍  
+Head over the [support](https://wordpress.org/support/theme/midday/) page to tell me if you’re having some issues or if you wish to see some features added to the theme 😉  
+You can also leave a review on the [reviews](https://wordpress.org/support/theme/midday/reviews/) page to give me a push 👍  
 Thanks in advance for your feedback !
 
 ## Final word
